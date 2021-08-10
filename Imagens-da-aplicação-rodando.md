@@ -17,7 +17,7 @@
 ##  POSTMAN - GET Cidade ##
 ![Get Cidade](https://testealfajor.000webhostapp.com/images/5.print_postman_get_cidade.PNG)
 ##  POSTMAN - GET Cidades Filtro por Nome ##
-![Get cidade por Nome](6.print_postman_get_cidades_por_nome.PNG)
+![Get Cidades por nome](https://testealfajor.000webhostapp.com/images/6.print_postman_get_cidades_por_nome.PNG)
 ##  POSTMAN - GET Cidades Filtro por Nome e Estado ##
 ![Get Cidade por nome e estado](https://testealfajor.000webhostapp.com/images/7.print_postman_get_cidades_por_nome_estado.PNG)
 ##  POSTMAN - GET Clientes Filtro por Nome ##
