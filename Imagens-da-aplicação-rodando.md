@@ -27,4 +27,5 @@
 ##  POSTMAN - GET Patch Clientes ##
 ![Patch clientes](https://testealfajor.000webhostapp.com/images/8.print_postman_patch_clientes.PNG)
 
-
+##  POSTMAN - Estrutura de pastas do projeto ##
+![estutura_pastas_projeto](https://testealfajor.000webhostapp.com/images/9.print_estrutura_de_pastas_projeto.PNG)
